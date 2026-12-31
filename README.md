@@ -27,3 +27,4 @@ Nach dem Klonen des Repositories bitte einmalig den Git-Hook aktivieren, damit u
 ```bash
 chmod +x .githooks/commit-msg
 git config core.hooksPath .githooks
+```
